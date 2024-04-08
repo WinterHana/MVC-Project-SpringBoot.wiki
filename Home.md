@@ -116,3 +116,8 @@ User, Product, Purchase 부분의 view를 EL, JSTL로 변경한다.
 - [x] User Component
 - [x] Product Component
 - [x] Purchase Component
+
+### 240409 - Spring Data JPA 변환 및 RestController 제작
+- [ ] User Component
+- [ ] Product Component
+- [ ] Purchase Component
