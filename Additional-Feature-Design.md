@@ -49,5 +49,12 @@
 - [x] 유저, 제품, 구매목록에 대한 삭제 추가
 
 ## 3. 돈을 이용한 구입 설계
+### 1) DB 설계
+![ERD ver 1 3](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/23fc42e6-c718-4bad-85a4-9adc19523c75)
+
+- Users Table에 mileage Column 추가
+
+### 2) 필요 기능
+- [ ] 
  
 ## 4. 장바구니 설계
