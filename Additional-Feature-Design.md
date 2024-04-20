@@ -50,7 +50,7 @@
 
 ## 3. 마일리지를 이용한 구입, 장바구니 설계
 ### 1) DB 설계
-![ERD ver 1 3](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/a713534e-4149-41ec-967c-c0474b98a3c1)
+![ERD ver 1 3](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/ad6460ae-b710-4c80-9500-295ee1281a38)
 
 #### 1. mileage
 - Users Table에 `mileage` Column 추가
