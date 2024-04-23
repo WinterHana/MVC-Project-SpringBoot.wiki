@@ -50,7 +50,7 @@
 
 ## 3. 마일리지를 이용한 구입, 장바구니 설계
 ### 1) DB 설계
-![ERD ver 1 3](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/ad6460ae-b710-4c80-9500-295ee1281a38)
+![ERD ver 1 3](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/e81094d2-c286-4aea-bdc2-002d47ad8b5b)# 
 
 #### 1. mileage
 - Users Table에 `mileage` Column 추가
@@ -59,6 +59,7 @@
 - Transaction의 `prod_no` 삭제 
 - Transaction의 `prod_count` 삭제 (더 이상 필요 없음)
 - Transaction의 `total_price` 추가 (총 금액 계산 및 매출 계산)
+- Transaction의 `tran_name` 추가 (이름 짓기 가능)
 - `TransactionList` 추가 : 하나의 구매 목록에 다양한 제품 내용을 반영하고자 함.
 - `Cart` 추가 : 장바구니 역할을 할 테이블 추가
 
