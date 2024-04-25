@@ -79,13 +79,13 @@
 - [x] 장바구니에 제품을 넣을 수 있다. 이때, 장바구니는 따로 Table을 통해 관리한다. -> `Cart` Table 사용
 
 2) 장바구니 내 구입
-- [ ] 장바구니의 전체 내용을 한 번에 구매 후 하나의 판매(transaction)로 관리해야 한다.
+- [x] 장바구니의 전체 내용을 한 번에 구매 후 하나의 판매(transaction)로 관리해야 한다.
 
 3) 바로 구입
-- [ ] 바로 구입 시, 1.2ver의 구입처럼 바로 구입 후, 판매로 관리할 수 있도록 한다.
+- [x] 바로 구입 시, 1.2ver의 구입처럼 바로 구입 후, 판매로 관리할 수 있도록 한다.
 
 4) 구매 내역 상세 보기
-- [ ] 구매 내역을 확인 시 구매한 제품 리스트들을 확인할 수 있어야 한다.
+- [x] 구매 내역을 확인 시 구매한 제품 리스트들을 확인할 수 있어야 한다.
 
 > 찜하기를 이용한 구입 알고리즘은 다음과 같다
 > 1. 먼저 `addPurchase`를 통해 구입 정보를 DB에 저장한다. 이때, 이제 `prod_no`, `prod_count`는 쓰지 않으므로 이에 대한 SQL 수정이 필요하다.
@@ -102,6 +102,7 @@
 > https://s7won.tistory.com/3
 >
 > https://data-marketing-bk.tistory.com/entry/SQL-JOIN-%ED%95%9C-%EB%B0%A9%EC%97%90-%EC%A0%95%EB%A6%AC-%EA%B0%9C%EB%85%90%EB%B6%80%ED%84%B0-%EC%BD%94%EB%93%9C%EA%B9%8C%EC%A7%80-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EB%B3%B4%EC%9E%90#google_vignette
+>
 > https://bmangrok.tistory.com/entry/Mybatis-%ED%95%B4%EC%89%AC%ED%83%9C%EA%B7%B8-%EA%B2%80%EC%83%89-%EC%BF%BC%EB%A6%AC-%EC%A7%9C%EA%B8%B0
 
 
