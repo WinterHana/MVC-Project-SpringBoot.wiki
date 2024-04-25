@@ -102,6 +102,8 @@
 > https://s7won.tistory.com/3
 >
 > https://data-marketing-bk.tistory.com/entry/SQL-JOIN-%ED%95%9C-%EB%B0%A9%EC%97%90-%EC%A0%95%EB%A6%AC-%EA%B0%9C%EB%85%90%EB%B6%80%ED%84%B0-%EC%BD%94%EB%93%9C%EA%B9%8C%EC%A7%80-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EB%B3%B4%EC%9E%90#google_vignette
+> https://bmangrok.tistory.com/entry/Mybatis-%ED%95%B4%EC%89%AC%ED%83%9C%EA%B7%B8-%EA%B2%80%EC%83%89-%EC%BF%BC%EB%A6%AC-%EC%A7%9C%EA%B8%B0
+
 
 ### 1) DB 설계
 ![ERD ver 1 4](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/e613d1a4-0809-47e6-9940-8bd558a54a49)
