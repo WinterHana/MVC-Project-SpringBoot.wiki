@@ -103,8 +103,10 @@
 >
 > https://data-marketing-bk.tistory.com/entry/SQL-JOIN-%ED%95%9C-%EB%B0%A9%EC%97%90-%EC%A0%95%EB%A6%AC-%EA%B0%9C%EB%85%90%EB%B6%80%ED%84%B0-%EC%BD%94%EB%93%9C%EA%B9%8C%EC%A7%80-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EB%B3%B4%EC%9E%90#google_vignette
 
+### 1) DB 설계
+![ERD ver 1 4](https://github.com/WinterHana/MVC-Project-SpringBoot/assets/102120762/e613d1a4-0809-47e6-9940-8bd558a54a49)
 
-### 1) 기본 목표
+### 2) 기본 목표
 - [ ] 제품에 해시태그를 다는 기능 추가
 - [ ] 제품 개수 다량 추가 (200개 정도)
 - [ ] 날씨 API로 오늘 날씨의 정보를 가져와서 해시태그를 통해 제품 추천하기
